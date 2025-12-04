@@ -36,3 +36,7 @@ def delete(request,id):
     member = get_object_or_404(Member, pk=id)
     member.delete()
     return redirect('/index/')
+
+def edit(req,id):
+    template = loader.get_template("edit.html") 
+    return HttpResponse(template.render({}, req))

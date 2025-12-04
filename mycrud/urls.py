@@ -23,6 +23,8 @@ urlpatterns = [
     path('index/', index),
     path('insert/',insert),
     path('insert_record/',insert_record),
-    path('delete/<int:id>',delete)
+    path('delete/<int:id>',delete),
+    path('edit/<int:id>',edit),
+    
     
 ]
